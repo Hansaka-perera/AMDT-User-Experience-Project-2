@@ -40,7 +40,7 @@
         <input type="hidden" id="login-role" value="student">
         <div class="login-form-heading">
           <h2 id="login-form-title">Student login</h2>
-          <p id="login-form-help">Enter the student demo account details.</p>
+          <p id="login-form-help">Enter the student account details.</p>
         </div>
         <div class="field">
           <label for="login-email">Email address</label>
@@ -59,7 +59,6 @@
         <p><b>Student:</b> student@campusconnect.demo / student123</p>
         <p><b>Admin:</b> admin@campusconnect.demo / admin123</p>
       </div>
-      <p class="login-disclaimer">Academic prototype only. These demo credentials are not secure accounts.</p>
     </div>
   </section>
 
@@ -89,7 +88,7 @@
         </div>
         <div class="profile-row">
           <div class="avatar" id="profile-avatar">ST</div>
-          <div class="profile-copy"><strong id="profile-name">Student account</strong><small id="profile-role">Student demo</small></div>
+          <div class="profile-copy"><strong id="profile-name">Student account</strong><small id="profile-role">Student</small></div>
           <button class="logout-icon" type="button" data-logout aria-label="Log out" title="Log out"><img class="ui-icon" src="assets/icons/logout.svg" alt="" aria-hidden="true"></button>
         </div>
       </div>
@@ -122,7 +121,7 @@
             <button class="btn btn-primary" data-page="report"><img class="inline-icon" src="assets/icons/plus.svg" alt="" aria-hidden="true"> Report an issue</button>
           </div>
           <div class="notice-banner"><div class="notice-icon"><img class="ui-icon" src="assets/icons/information.svg" alt="" aria-hidden="true"></div><div><strong>A better campus starts with being heard.</strong><p>Use this portal to report a problem, then check your request for updates.</p></div><button class="notice-close" id="notice-close" aria-label="Dismiss information banner"><img class="ui-icon" src="assets/icons/close.svg" alt="" aria-hidden="true"></button></div>
-          <div class="section-heading"><div><h2>Your overview</h2><p class="muted">A quick look at your requests</p></div><span class="demo-tag">DEMO DATA</span></div>
+          <div class="section-heading"><div><h2>Your overview</h2><p class="muted">A quick look at your requests</p></div>  </div>
           <div class="stats-grid">
             <article class="stat-card"><div class="stat-top"><span class="stat-icon blue"><img class="ui-icon" src="assets/icons/requests.svg" alt="" aria-hidden="true"></span><span class="stat-caption">ALL REQUESTS</span></div><div class="stat-number" id="stat-total">2</div><div class="stat-foot">Requests submitted in this browser</div></article>
             <article class="stat-card"><div class="stat-top"><span class="stat-icon amber"><img class="ui-icon" src="assets/icons/clock.svg" alt="" aria-hidden="true"></span><span class="stat-caption">UNDER REVIEW</span></div><div class="stat-number" id="stat-review">1</div><div class="stat-foot">Being checked by the support team</div></article>
@@ -135,7 +134,6 @@
             </section>
             <aside class="panel quick-panel"><div class="quick-illustration"><div class="illustration-circle"><img class="ui-icon" src="assets/icons/sparkle.svg" alt="" aria-hidden="true"></div><div class="illustration-lines"><i></i><i></i><i></i></div></div><p class="eyebrow">QUICK ACTION</p><h2>Something not right on campus?</h2><p class="muted">Tell us what happened. A clear report helps the right team understand the issue.</p><button class="btn btn-primary btn-full" data-page="report">Create a report <img class="inline-icon" src="assets/icons/arrow-right.svg" alt="" aria-hidden="true"></button></aside>
           </div>
-          <p class="demo-note">This prototype uses illustrative demo requests and stores new reports only in this browser. It is not connected to a real campus support team.</p>
         </section>
 
         <section class="page" id="page-report" aria-labelledby="report-title">
@@ -180,7 +178,7 @@
             <button class="btn btn-primary" data-page="admin-requests">Manage requests <img class="inline-icon" src="assets/icons/arrow-right.svg" alt="" aria-hidden="true"></button>
           </div>
           <div class="notice-banner"><div class="notice-icon">i</div><div><strong>Administrator workspace</strong><p>Review each report and update its status so students can track progress.</p></div></div>
-          <div class="section-heading"><div><h2>Request summary</h2><p class="muted">All requests saved in this browser</p></div><span class="demo-tag">DEMO DATA</span></div>
+          <div class="section-heading"><div><h2>Request summary</h2><p class="muted">All requests saved in this browser</p></div>  </div>
           <div class="stats-grid">
             <article class="stat-card"><div class="stat-top"><span class="stat-icon blue"><img class="ui-icon" src="assets/icons/requests.svg" alt="" aria-hidden="true"></span><span class="stat-caption">TOTAL REQUESTS</span></div><div class="stat-number" id="admin-stat-total">0</div><div class="stat-foot">All student reports</div></article>
             <article class="stat-card"><div class="stat-top"><span class="stat-icon amber"><img class="ui-icon" src="assets/icons/clock.svg" alt="" aria-hidden="true"></span><span class="stat-caption">OPEN REQUESTS</span></div><div class="stat-number" id="admin-stat-open">0</div><div class="stat-foot">Received or being reviewed</div></article>
@@ -206,7 +204,6 @@
           <p class="demo-note">Choose a new status and select Update. The student panel will show the changed status when you log back in.</p>
         </section>
       </main>
-      <footer class="footer"><span>CampusConnect | Academic prototype</span><span>Designed for a clearer student support experience</span></footer>
     </div>
   </div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
