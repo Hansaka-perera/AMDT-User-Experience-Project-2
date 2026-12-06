@@ -72,7 +72,7 @@
     $('#login-form-title').textContent = selectedRole === 'admin' ? 'Administrator login' : 'Student login';
     $('#login-form-help').textContent = selectedRole === 'admin'
       ? 'Enter the administrator demo account details.'
-      : 'Enter the student demo account details.';
+      : 'Enter the student account details.';
     $$('.login-role-card').forEach(card => {
       const selected = card.dataset.roleChoice === selectedRole;
       card.classList.toggle('selected', selected);
@@ -109,7 +109,7 @@
     $('#workspace-label').textContent = isAdmin ? 'ADMIN PORTAL' : 'STUDENT PORTAL';
     $('#profile-avatar').textContent = currentUser.initials;
     $('#profile-name').textContent = currentUser.name;
-    $('#profile-role').textContent = isAdmin ? 'Administrator demo' : 'Student demo';
+    $('#profile-role').textContent = isAdmin ? 'Administrator' : 'Student';
     $('#top-avatar').textContent = currentUser.initials;
     $('#topbar-role-label').textContent = isAdmin ? 'Admin portal' : 'Student portal';
     $('#breadcrumb-role').textContent = isAdmin ? 'Admin portal' : 'Student portal';

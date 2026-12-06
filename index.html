@@ -117,7 +117,7 @@
       <main id="main-content" tabindex="-1">
         <section class="page active" id="page-dashboard" aria-labelledby="dashboard-title">
           <div class="page-heading heading-row">
-            <div><p class="eyebrow">MONDAY, STUDENT PORTAL</p><h1 id="dashboard-title">Good day, student <img class="inline-icon wave" src="assets/icons/sparkle.svg" alt="" aria-hidden="true"></h1><p class="subheading">A clearer way to raise campus issues and follow their progress.</p></div>
+            <div><p class="eyebrow">MONDAY, STUDENT PORTAL</p><h1 id="dashboard-title">Good day, student </h1><p class="subheading">A clearer way to raise campus issues and follow their progress.</p></div>
             <button class="btn btn-primary" data-page="report"><img class="inline-icon" src="assets/icons/plus.svg" alt="" aria-hidden="true"> Report an issue</button>
           </div>
           <div class="notice-banner"><div class="notice-icon"><img class="ui-icon" src="assets/icons/information.svg" alt="" aria-hidden="true"></div><div><strong>A better campus starts with being heard.</strong><p>Use this portal to report a problem, then check your request for updates.</p></div><button class="notice-close" id="notice-close" aria-label="Dismiss information banner"><img class="ui-icon" src="assets/icons/close.svg" alt="" aria-hidden="true"></button></div>
@@ -125,14 +125,14 @@
           <div class="stats-grid">
             <article class="stat-card"><div class="stat-top"><span class="stat-icon blue"><img class="ui-icon" src="assets/icons/requests.svg" alt="" aria-hidden="true"></span><span class="stat-caption">ALL REQUESTS</span></div><div class="stat-number" id="stat-total">2</div><div class="stat-foot">Requests submitted in this browser</div></article>
             <article class="stat-card"><div class="stat-top"><span class="stat-icon amber"><img class="ui-icon" src="assets/icons/clock.svg" alt="" aria-hidden="true"></span><span class="stat-caption">UNDER REVIEW</span></div><div class="stat-number" id="stat-review">1</div><div class="stat-foot">Being checked by the support team</div></article>
-            <article class="stat-card"><div class="stat-top"><span class="stat-icon green"><img class="ui-icon" src="assets/icons/check.svg" alt="" aria-hidden="true"></span><span class="stat-caption">RESOLVED</span></div><div class="stat-number" id="stat-resolved">0</div><div class="stat-foot">Marked as completed</div></article>
+            <article class="stat-card"><div class="stat-top"><span class="stat-icon green"><img class="ui-icon" src="assets/icons/check2.svg" alt="" aria-hidden="true"></span><span class="stat-caption">RESOLVED</span></div><div class="stat-number" id="stat-resolved">0</div><div class="stat-foot">Marked as completed</div></article>
           </div>
           <div class="content-grid">
             <section class="panel recent-panel" aria-labelledby="recent-title">
               <div class="panel-heading"><div><h2 id="recent-title">Recent requests</h2><p class="muted">Keep track of what you have reported.</p></div><button class="link-button" data-page="requests">View all <img class="inline-icon" src="assets/icons/arrow-right.svg" alt="" aria-hidden="true"></button></div>
               <div id="recent-list" class="request-list"></div>
             </section>
-            <aside class="panel quick-panel"><div class="quick-illustration"><div class="illustration-circle"><img class="ui-icon" src="assets/icons/sparkle.svg" alt="" aria-hidden="true"></div><div class="illustration-lines"><i></i><i></i><i></i></div></div><p class="eyebrow">QUICK ACTION</p><h2>Something not right on campus?</h2><p class="muted">Tell us what happened. A clear report helps the right team understand the issue.</p><button class="btn btn-primary btn-full" data-page="report">Create a report <img class="inline-icon" src="assets/icons/arrow-right.svg" alt="" aria-hidden="true"></button></aside>
+            <aside class="panel quick-panel"><div class="quick-illustration"><div class="illustration-circle"><img class="ui-icon" src="assets/icons/sparkle.svg" alt="" aria-hidden="true"></div><div class="illustration-lines"><i></i><i></i><i></i></div></div><h2>Something not right on campus?</h2><p class="muted">Tell us what happened. A clear report helps the right team understand the issue.</p><button class="btn btn-primary btn-full" data-page="report">Create a report <img class="inline-icon" src="assets/icons/arrow-right.svg" alt="" aria-hidden="true"></button></aside>
           </div>
         </section>
 
@@ -142,22 +142,20 @@
             <section class="panel form-panel">
               <div class="form-intro"><div class="step-badge">01</div><div><h2>Issue details</h2><p class="muted">Fields marked with <span class="required-mark">*</span> are required.</p></div></div>
               <form id="report-form" novalidate>
-                <div class="field"><label for="category">Issue category <span class="required-mark">*</span></label><select id="category" name="category" required><option value="">Choose a category</option><option>Facilities & maintenance</option><option>Wi-Fi & technology</option><option>Cleanliness</option><option>Safety & security</option><option>Accessibility</option><option>Other</option></select><small class="field-help">Choose the category that best matches your issue.</small><span class="field-error" id="category-error"></span></div>
-                <div class="field"><label for="title">Short title <span class="required-mark">*</span></label><input id="title" name="title" type="text" maxlength="70" placeholder="e.g. Wi-Fi not working in the library" required><small class="field-help">Use a short title that explains the issue.</small><span class="field-error" id="title-error"></span></div>
-                <div class="field"><label for="location">Campus location <span class="required-mark">*</span></label><input id="location" name="location" type="text" maxlength="80" placeholder="e.g. Library, Level 2" required><small class="field-help">Tell us where the issue can be found.</small><span class="field-error" id="location-error"></span></div>
-                <div class="field"><label for="description">Description <span class="required-mark">*</span></label><textarea id="description" name="description" rows="5" maxlength="500" placeholder="Describe what happened and any details that may help..." required></textarea><div class="field-meta"><small class="field-help">Avoid including sensitive personal information.</small><small id="char-count">0 / 500</small></div><span class="field-error" id="description-error"></span></div>
+                <div class="field"><label for="category">Issue category <span class="required-mark">*</span></label><select id="category" name="category" required><option value="">Choose a category</option><option>Facilities & maintenance</option><option>Wi-Fi & technology</option><option>Cleanliness</option><option>Safety & security</option><option>Accessibility</option><option>Other</option></select><span class="field-error" id="category-error"></span></div>
+                <div class="field"><label for="title">Short title <span class="required-mark">*</span></label><input id="title" name="title" type="text" maxlength="70" placeholder="e.g. Wi-Fi not working in the library" required><span class="field-error" id="title-error"></span></div>
+                <div class="field"><label for="location">Campus location <span class="required-mark">*</span></label><input id="location" name="location" type="text" maxlength="80" placeholder="e.g. Library, Level 2" required><span class="field-error" id="location-error"></span></div>
+                <div class="field"><label for="description">Description <span class="required-mark">*</span></label><textarea id="description" name="description" rows="5" maxlength="500" placeholder="Describe what happened and any details that may help..." required></textarea><div class="field-meta"><small id="char-count">0 / 500</small></div><span class="field-error" id="description-error"></span></div>
                 <div class="form-actions"><button class="btn btn-secondary" type="reset">Clear form</button><button class="btn btn-primary" type="submit">Submit request <img class="inline-icon" src="assets/icons/arrow-right.svg" alt="" aria-hidden="true"></button></div>
-                <p class="privacy-note"><img class="ui-icon" src="assets/icons/privacy.svg" alt="" aria-hidden="true"> Demo only: your report is saved in local browser storage, not sent to campus staff.</p>
               </form>
             </section>
-            <aside class="panel guidance-panel"><div class="guidance-icon"><img class="ui-icon" src="assets/icons/sparkle.svg" alt="" aria-hidden="true"></div><h2>Make your report useful</h2><ul class="guidance-list"><li><span><img class="ui-icon" src="assets/icons/check.svg" alt="" aria-hidden="true"></span><div><strong>Be specific</strong><p>Include the exact building or area.</p></div></li><li><span><img class="ui-icon" src="assets/icons/check.svg" alt="" aria-hidden="true"></span><div><strong>Describe the impact</strong><p>Explain how the issue affects students.</p></div></li><li><span><img class="ui-icon" src="assets/icons/check.svg" alt="" aria-hidden="true"></span><div><strong>Keep it respectful</strong><p>Use clear language and avoid personal details.</p></div></li></ul><div class="response-note"><strong>What happens next?</strong><p>Your request receives a reference number so you can find it later in My requests.</p></div></aside>
+            <aside class="panel guidance-panel"><div class="guidance-icon"></div><h2>Make your report useful</h2><ul class="guidance-list"><li><span></span><div><strong>Be specific</strong><p>Include the exact building or area.</p></div></li><li><span><img class="ui-icon" src="assets/icons/check2.svg" alt="" aria-hidden="true"></span><div><strong>Describe the impact</strong><p>Explain how the issue affects students.</p></div></li><li><span><img class="ui-icon" src="assets/icons/check2.svg" alt="" aria-hidden="true"></span><div><strong>Keep it respectful</strong><p>Use clear language and avoid personal details.</p></div></li></ul><div class="response-note"><strong>What happens next?</strong><p>Your request receives a reference number so you can find it later in My requests.</p></div></aside>
           </div>
         </section>
 
         <section class="page" id="page-requests" aria-labelledby="requests-title">
           <div class="page-heading heading-row"><div><p class="eyebrow">YOUR ACTIVITY</p><h1 id="requests-title">My requests</h1><p class="subheading">Review the issues you have submitted and their latest demo status.</p></div><button class="btn btn-primary" data-page="report"><img class="inline-icon" src="assets/icons/plus.svg" alt="" aria-hidden="true"> New request</button></div>
           <div class="panel requests-panel"><div class="request-toolbar"><div class="search-wrap"><img class="ui-icon" src="assets/icons/search.svg" alt="" aria-hidden="true"><input id="request-search" type="search" placeholder="Search your requests" aria-label="Search your requests"></div><label class="filter-label" for="status-filter">Status</label><select id="status-filter" class="filter-select"><option value="all">All requests</option><option value="Received">Received</option><option value="Under review">Under review</option><option value="In progress">In progress</option><option value="Resolved">Resolved</option></select></div><div id="all-requests" class="all-request-list"></div></div>
-          <p class="demo-note">Statuses shown for sample requests are illustrative. Newly created requests start as Received.</p>
         </section>
 
         <section class="page" id="page-detail" aria-labelledby="detail-title">
@@ -188,7 +186,6 @@
             <div class="panel-heading"><div><h2>Recent student requests</h2><p class="muted">The latest reports submitted through the student panel.</p></div><button class="link-button" data-page="admin-requests">View all <img class="inline-icon" src="assets/icons/arrow-right.svg" alt="" aria-hidden="true"></button></div>
             <div id="admin-recent-list" class="admin-recent-list"></div>
           </section>
-          <p class="demo-note">Prototype limitation: the admin and student panels share data only in this browser. This is not a live campus system.</p>
         </section>
 
         <section class="page" id="page-admin-requests" aria-labelledby="admin-requests-title">
@@ -207,7 +204,7 @@
     </div>
   </div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <div id="success-modal" class="modal-backdrop" hidden><section class="success-modal" role="dialog" aria-modal="true" aria-labelledby="success-title"><div class="success-check"><img class="ui-icon" src="assets/icons/check.svg" alt="" aria-hidden="true"></div><p class="eyebrow">REQUEST CREATED</p><h2 id="success-title">Your report is ready</h2><p class="muted">Your demo request has been saved in this browser. Keep this reference number for the prototype.</p><div class="success-reference" id="success-reference"></div><div class="modal-actions"><button class="btn btn-secondary" id="modal-close">Close</button><button class="btn btn-primary" id="view-created-request">View request</button></div></section></div>
+  <div id="success-modal" class="modal-backdrop" hidden><section class="success-modal" role="dialog" aria-modal="true" aria-labelledby="success-title"><div class="success-check"><img class="ui-icon" src="assets/icons/check2.svg" alt="" aria-hidden="true"></div><p class="eyebrow">REQUEST CREATED</p><h2 id="success-title">Your report is ready</h2><p class="muted">Your demo request has been saved in this browser. Keep this reference number for the prototype.</p><div class="success-reference" id="success-reference"></div><div class="modal-actions"><button class="btn btn-secondary" id="modal-close">Close</button><button class="btn btn-primary" id="view-created-request">View request</button></div></section></div>
   <script src="script.js"></script>
 </body>
 </html>
