@@ -89,7 +89,7 @@
     const expected = USERS[role];
 
     if (!expected || email !== expected.email || password !== expected.password) {
-      $('#login-error').textContent = 'The email or password does not match this demo account.';
+      $('#login-error').textContent = 'The email or password does not match this account.';
       return;
     }
 
@@ -153,11 +153,11 @@
   }
 
   function requestIcon(category) {
-    if (category.includes('Wi-Fi') || category.includes('technology')) return 'assets/icons/category-technology.svg';
-    if (category.includes('Cleanliness')) return 'assets/icons/category-cleanliness.svg';
-    if (category.includes('Safety')) return 'assets/icons/category-safety.svg';
-    if (category.includes('Accessibility')) return 'assets/icons/category-accessibility.svg';
-    return 'assets/icons/category-facilities.svg';
+    if (category.includes('Wi-Fi') || category.includes('technology')) return 'assets/icons/Frame_2.svg';
+    if (category.includes('Cleanliness')) return 'assets/icons/Frame_2.svg';
+    if (category.includes('Safety')) return 'assets/icons/Frame_2.svg';
+    if (category.includes('Accessibility')) return 'assets/icons/Frame_2.svg';
+    return 'assets/icons/Frame_2.svg';
   }
 
   function requestMarkup(request) {
