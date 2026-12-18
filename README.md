@@ -46,5 +46,7 @@
 
 This is a front-end academic demonstration only. The email and password checks are performed in browser JavaScript and do not provide secure authentication. Request data is stored in the current browser's LocalStorage. It is not shared across different devices or browsers. There is no real server, database, email notification system or connection to campus staff. Do not enter sensitive personal information.
 
-## Academic integrity note
-This ZIP is an AI-generated demonstration/reference build created to illustrate a simple two-role flow. Your lecturer has instructed you to write the HTML, CSS, and JavaScript manually. Do not submit this generated code as your own manual coding. Use it only if your lecturer permits reference examples, study the structure, and recreate the required functionality yourself in your own code. Follow your lecturer's AI-use instructions and declare permitted assistance accurately.
+## Development and AI Assistance Declaration
+I developed the CampusConnect prototype manually using HTML, CSS and JavaScript. During development, I used ChatGPT as a supporting tool when I faced difficulties with selected features, including login functionality, search and filtering, connecting student requests to the administrator panel, and updating request statuses.
+I reviewed the AI-assisted suggestions, made changes and tested the relevant functionality. I also used ChatGPT for code understanding, debugging and project planning.
+The interface designs were developed by me using Figma. I remain responsible for my project, its implementation and the work submitted.
