@@ -1,4 +1,4 @@
-# CampusConnect – Student and Admin Demo Prototype
+# CampusConnect - Student and Admin Demo Prototype
 
 ## What is included
 
@@ -46,16 +46,5 @@
 
 This is a front-end academic demonstration only. The email and password checks are performed in browser JavaScript and do not provide secure authentication. Request data is stored in the current browser's LocalStorage. It is not shared across different devices or browsers. There is no real server, database, email notification system or connection to campus staff. Do not enter sensitive personal information.
 
-## Academic Integrity and AI Use Declaration
-
-I developed the CampusConnect prototype through my own practical work, manually working on the project files and developing the application structure and interface.
-
-During development, I used AI tools for assistance with understanding code, solving programming problems and implementing or improving selected functionalities. The specific areas where I received AI assistance included:
-
-- Developing the email and password login functionality.
-- Implementing the search bar.
-- Developing the filtering functionality.
-- Connecting student-submitted requests to the administrator panel using browser LocalStorage.
-- Implementing request status updates in the administrator panel and displaying the updated status in the student panel.
-
-I reviewed the AI-assisted suggestions, worked with the code and tested the relevant features during development. I remain responsible for the final prototype and its functionality, and I can explain the main features and technical decisions used in the project.
+## Academic integrity note
+This ZIP is an AI-generated demonstration/reference build created to illustrate a simple two-role flow. Your lecturer has instructed you to write the HTML, CSS, and JavaScript manually. Do not submit this generated code as your own manual coding. Use it only if your lecturer permits reference examples, study the structure, and recreate the required functionality yourself in your own code. Follow your lecturer's AI-use instructions and declare permitted assistance accurately.
